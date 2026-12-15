@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "cracking sb momma",     // this is what people actually see
+        state: "hacking satellites",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
